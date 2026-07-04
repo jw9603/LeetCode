@@ -7,3 +7,4 @@
 | # | Title | Difficulty | Solution |
 |---|-------|------------|----------|
 | 1768 | Merge Strings Alternately | Easy | [1768.py](1768.py) |
+| 1071 | Greatest Common Divisor of Strings | Easy | [1071.py](1071.py) |
